@@ -1,0 +1,25 @@
+# SPDX-License-Identifier: Apache-2.0
+#File armfly_stm32f429bit6_defconfig
+
+# Enable MPU
+CONFIG_ARM_MPU=y
+
+# Enable HW stack protection
+CONFIG_HW_STACK_PROTECTION=y
+
+CONFIG_SERIAL=y
+
+# console
+CONFIG_CONSOLE=y
+CONFIG_UART_CONSOLE=y
+
+# enable GPIO
+CONFIG_GPIO=y
+
+# Enable External Memory
+CONFIG_MEMC=y
+
+CONFIG_MEMC_STM32=y
+CONFIG_MEMC_STM32_NOR_PSRAM=y
+# 你已经在用 SDRAM 的话也可以显式写：
+CONFIG_MEMC_STM32_SDRAM=y

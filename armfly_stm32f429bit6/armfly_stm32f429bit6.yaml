@@ -1,0 +1,21 @@
+identifier: armfly_stm32f429bit6
+name: Armfly STM32F429BIT6
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+ram: 192
+flash: 2048
+supported:
+  - uart
+  - gpio
+  - counter
+  - i2c
+  - spi
+  - pwm
+  - rtc
+  - display
+  - memc
+  - netif:eth
+vendor: armfly
